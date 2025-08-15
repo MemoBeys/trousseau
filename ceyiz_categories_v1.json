@@ -1,0 +1,247 @@
+{
+  "generatedAt": "2025-08-15T00:00:00Z",
+  "categories": [
+    {
+      "name": "Mutfak",
+      "items": [
+        "Kahve Makinesi (Filtre)",
+        "Türk Kahve Makinesi",
+        "Çay Makinesi",
+        "Kettle",
+        "Blender Seti",
+        "El Blender",
+        "Mikser",
+        "Mutfak Şefi",
+        "Tost Makinesi",
+        "Meyve Sıkacağı",
+        "Airfryer",
+        "Bıçak Seti",
+        "Doğrama Tahtası",
+        "Rende",
+        "Mutfak Makası",
+        "Merdane",
+        "Süzgeç (Büyük)",
+        "Süzgeç (Küçük)",
+        "Kevgir",
+        "Spatula (Silikon)",
+        "Çırpıcı (Tel)",
+        "Hamur Fırçası",
+        "Ölçü Kapları Seti",
+        "Ölçü Kaşıkları Seti",
+        "Limon Sıkacağı",
+        "Sarımsak Ezici",
+        "Açacak (Konserve/Şişe)",
+        "Soyacak",
+        "Mutfak Termometresi",
+        "Kıyma Tahtası (Et)",
+        "Kıyma Tahtası (Sebze)",
+        "Tencere Seti (Çelik)",
+        "Tava (28 cm)",
+        "Döküm Tava",
+        "Granit Tencere",
+        "Düdüklü Tencere",
+        "Sahan",
+        "Wok Tava",
+        "Fırın Tepsisi",
+        "Kek Kalıbı",
+        "Borcam Seti",
+        "Isıya Dayanıklı Cam Kap",
+        "Fırın Izgarası",
+        "Tart Kalıbı",
+        "Muffin Kalıbı",
+        "Pizza Tepsisi",
+        "Yemek Takımı (24 Parça)",
+        "Kahvaltı Takımı",
+        "Çatal-Bıçak-Kaşık Takımı",
+        "Su Bardağı Seti",
+        "Meşrubat Bardağı Seti",
+        "Şarap Kadehi Seti",
+        "Çay Bardağı & Tabağı Seti",
+        "Fincan Takımı (6 Kişilik)",
+        "Kase Seti",
+        "Servis Tabağı",
+        "Sunum Tahtası",
+        "Sosluk",
+        "Şekerlik",
+        "Tuzluk-Biberlik",
+        "Peçetelik",
+        "Saklama Kabı (Cam) Set",
+        "Saklama Kabı (Plastik) Set",
+        "Vakumlu Poşet Seti",
+        "Baharatlık Seti",
+        "Yağlık-Sirkelik",
+        "Ekmek Kutusu",
+        "Termos (1L)",
+        "Matara",
+        "Buzluk Kalıbı",
+        "Kavanoz (Cam) Set"
+      ]
+    },
+    {
+      "name": "Büyük Beyaz Eşya",
+      "items": [
+        "Buzdolabı",
+        "Bulaşık Makinesi",
+        "Çamaşır Makinesi",
+        "Kurutma Makinesi",
+        "Fırın (Ankastre)",
+        "Ocak (Ankastre)",
+        "Ankastre Set (Fırın+Ocak+Davlumbaz)",
+        "Derin Dondurucu"
+      ]
+    },
+    {
+      "name": "Elektronik & Ev Aletleri",
+      "items": [
+        "Ütü",
+        "Ütü Masası",
+        "Süpürge (Dikey)",
+        "Süpürge (Robot)",
+        "Süpürge (Toz Torbalı)",
+        "Hava Temizleyici",
+        "Nem Giderici",
+        "Vantilatör",
+	      "Televizyon",
+        "Klima (Split)",
+        "Bilgisayar Kasa",
+        "Monitör",
+        "Klavye",
+        "Mouse",
+        "Kulaklık"
+      ]
+    },
+    {
+      "name": "Banyo",
+      "items": [
+        "Havlu Seti (El+Yüz)",
+        "Banyo Havlusu",
+        "Paspas Seti",
+        "Banyo Aksesuar Seti",
+        "Sabunluk",
+        "Diş Fırçalık",
+        "Çöp Kovası (Banyo)",
+        "Klozet Fırçası",
+        "Askı"
+      ]
+    },
+    {
+      "name": "Yatak Odası",
+      "items": [
+        "Nevresim Takımı (Çift Kişilik)",
+        "Yorgan (Çift Kişilik)",
+        "Yastık (Çift)",
+        "Battaniye",
+        "Çarşaf (Lastikli)",
+        "Yedek Nevresim Takımı",
+        "Yatak Örtüsü",
+        "Yastık Kılıfı (Yedek)",
+        "Yorgan (Yedek)",
+        "Pike Takımı",
+	      "Müstehçen Kıyafetler"
+      ]
+    },
+    {
+      "name": "Çamaşır & Ütü",
+      "items": [
+        "Çamaşır Sepeti",
+        "Kurutmalık (Çamaşır)",
+        "Mandal Seti",
+	      "Ütü Masası",
+	      "Tel Çamaşır Asmalık",
+        "Ütü Masası Kılıfı",
+        "Buhar Kazanlı Ütü"
+      ]
+    },
+    {
+      "name": "Temizlik & Sarf",
+      "items": [
+        "Temizlik Kovası & Mop",
+        "Paspas",
+        "Süpürge & Faraş",
+        "Toz Bezi Seti",
+        "Mikrofiber Bez Seti",
+        "Bulaşık Deterjanı",
+        "Sıvı Sabun",
+        "Kağıt Havlu",
+        "Tuvalet Kağıdı",
+        "Çöp Poşeti Seti",
+        "Cam Temizleyici",
+        "Çamaşır Suyu"
+      ]
+    },
+    {
+      "name": "Salon",
+      "items": [
+        "Koltuk Takımı",
+        "Sehpa (Orta)",
+        "Yan Sehpa",
+        "TV Ünitesi",
+        "Raf (Duvar)",
+        "Halı",
+        "Perde (Salon)",
+        "Stor Perde",
+        "Kırlent Seti",
+        "Battaniye (TV)"
+      ]
+    },
+    {
+      "name": "Aydınlatma",
+      "items": [
+        "Avize (Salon)",
+        "Avize (Yatak Odası)",
+        "Abajur",
+        "Lambader",
+        "LED Şerit",
+        "Gece Lambası"
+      ]
+    },
+    {
+      "name": "Depolama & Düzenleme",
+      "items": [
+        "Gardırop Düzenleyici",
+        "Ayakkabılık",
+        "Vakumlu Hurç",
+        "Çekmece Düzenleyici",
+        "Askı Seti",
+        "Kırışık Önleyici Askı",
+        "Kumaş Kutu Seti",
+        "Takı Düzenleyici"
+      ]
+    },
+    {
+      "name": "Güvenlik & Elektrik",
+      "items": [
+        "Priz Çoklayıcı",
+        "Uzatma Kablosu",
+        "Aşırı Akım Korumalı Grup Priz",
+        "Duman Dedektörü",
+        "Karbonmonoksit Alarmı",
+        "Kapı Durdurucu",
+        "Dijital Kapı Gözü"
+      ]
+    },
+    {
+      "name": "Misafirlik & İkram",
+      "items": [
+        "Misafir Yemek Takımı (12 Kişilik)",
+        "Misafir Çatal-Bıçak Takımı",
+        "Kahve Fincanı (6+6)",
+        "Su Bardağı (12'li)",
+        "Şekerlik (Misafirlik)",
+        "Sunumluk (3'lü)",
+        "Tepsi (Süs)"
+      ]
+    },
+    {
+      "name": "Balkon & Dış Mekan",
+      "items": [
+        "Balkon Masa-Sandalye Seti",
+        "Saksı Seti",
+        "Sulama Kabı",
+        "Mangal (Küçük)",
+        "Askılıklı Kurutmalık (Balkon)",
+        "Sineklik"
+      ]
+    }
+  ]
+}
